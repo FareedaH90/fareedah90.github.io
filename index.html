@@ -3,66 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | Your Name here</title>
+    <title>Portfolio | Fareeda Hamid</title>
 
-    <!-- ! Apply fonts imported from Google Fonts -->
+    <!-- Google Fonts -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
 
-    <!-- ! Internal styes -->
     <style>
-      /* CSS variables for easy theme management */
-      :root{
+      :root {
         --primary-color: #1a1a1a;
         --secondary-color: #6c757d;
-        --accent-color: #4caf50; /* touch of green accents */
+        --accent-color: #5e9ca0;
+        --hover-color: #d4a5a5;
         --light-bg-color: #f8f9fa;
-        --white: #fff; /* #fff === #ffffff */
-        --border-radius: 0.5rem; /* 8px border radius */
+        --white: #ffffff;
+        --border-radius: 0.5rem;
         --transition-speed: 0.3s;
-        font-size: 100%; /* Default size = 16px === 1rem === 100% */
+        font-size: 100%;
       }
 
-      /* Base styling & Font Application */
-      /* Reset All elements on the web page */
-      *{
+      * {
         box-sizing: border-box;
-        margin: 10;
+        margin: 0;
         padding: 0;
       }
 
-      body{
-        font-family: "Lato", sans-serif;
+      body {
+        font-family: "Poppins", sans-serif;
         line-height: 1.6;
         color: var(--primary-color);
         background-color: var(--white);
         scroll-behavior: smooth;
       }
 
-      /* Reusable component */
-      /* Class selector */
-      .section-padding{
-        padding: 5rem 1.25rem; /* 80px 20px */
-        max-width: 75rem; /* Converts to 1200px */
-        margin: 0 auto; /* top & bottom = 0px, left and right = flushed */
+      .section-padding {
+        padding: 5rem 1.25rem;
+        max-width: 75rem;
+        margin: 0 auto;
       }
 
-      /* Tag selector, targetting h2 */
-      h2{
+      h2 {
         font-size: 2.5rem;
         text-align: center;
         margin-bottom: 3.75rem;
         color: var(--primary-color);
+        font-family: "Playfair Display", serif;
+        letter-spacing: 0.05rem;
       }
 
-      /* Navigation */
-      nav{
+      /* NAVIGATION */
+      nav {
         display: flex;
-        justify-content: center;    /* horizontal alignment */
-        align-items: center;        /* vertical alignment */
-        padding: 0.9375rem 1.25rem; /* Top, Bottom = 15px, Left, Right = 20px */
+        justify-content: center;
+        align-items: center;
+        padding: 1rem 1.25rem;
         background-color: var(--white);
         box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.05);
         position: sticky;
@@ -70,32 +66,30 @@
         z-index: 1000;
       }
 
-      /* Descendent Selector */
-      nav a{
-        margin: 0 0.9375rem;
+      nav a {
+        margin: 0 1rem;
         text-decoration: none;
         color: var(--primary-color);
         font-weight: 600;
         transition: color var(--transition-speed);
       }
 
-      nav a:hover{
+      nav a:hover {
         color: var(--accent-color);
       }
 
-      /* 1. Landing Section */
-      /* ID selector */
+      /* LANDING */
       #landing {
-        min-height: 80dvh;                          /* When viewing landing section, take up 80% of the screen estate dynimically */
+        min-height: 80dvh;
         display: flex;
-        justify-content: center;                    /* Align content center horizontally */
-        align-items: center;                        /* Align content center vertically*/
-        text-align: center;                         /* Align all text center */
-        background-color: var(--light-bg-color);    
-        border-radius: 0 0 2rem 2rem;               /* tl, tr, bl, br */
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background-color: var(--light-bg-color);
+        border-radius: 0 0 2rem 2rem;
       }
 
-      .landing-content{
+      .landing-content {
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -103,7 +97,7 @@
         padding: 1.25rem;
       }
 
-      .profile-pic-large{
+      .profile-pic-large {
         width: 9.375rem;
         height: 9.375rem;
         border-radius: 50%;
@@ -112,77 +106,342 @@
         margin-bottom: 0.625rem;
       }
 
-      .landing-content h1{
+      .landing-content h1 {
         font-size: 3.75rem;
         font-weight: 700;
-
       }
 
-      .landing-content p{
+      .landing-content p {
         font-size: 1.2rem;
         color: var(--secondary-color);
         margin-bottom: 1.25rem;
       }
 
-      .cta-group a{
-       display: inline-block;
-       padding: 0.625rem 1.5625rem;
-       margin: 0 0.625rem;
-       text-decoration: none;
-       border-radius: var(--border-radius);
-       font-weight: 600;
-       transition: all var(--transition-speed);
-       border: 0.125rem solid var(--primary-color)
+      .cta-group a {
+        display: inline-block;
+        padding: 0.625rem 1.5625rem;
+        margin: 0 0.625rem;
+        text-decoration: none;
+        border-radius: var(--border-radius);
+        font-weight: 600;
+        transition: all var(--transition-speed);
+        border: 0.125rem solid var(--primary-color);
       }
 
-      .primary-cta{
+      .primary-cta {
         background-color: var(--primary-color);
         color: var(--white);
-
       }
 
-      .primary-cta:hover{
+      .primary-cta:hover {
         background-color: var(--accent-color);
         border-color: var(--accent-color);
-        box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2); /* Converted from 0 4px 8px */
-
+        box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.2);
       }
 
-      .secondary-cta{
-      background-color: var(--white);
+      .secondary-cta {
+        background-color: var(--white);
         color: var(--primary-color);
       }
 
-      .secondary-cta:hover{
+      .secondary-cta:hover {
         background-color: var(--primary-color);
         color: var(--white);
-
       }
 
+      /* ABOUT ME */
+      #about {
+        background-color: var(--white);
+      }
+
+      .about-grid {
+        display: flex;
+        gap: 2.5rem;
+        align-items: flex-start;
+      }
+
+      .about-image {
+        flex: 1;
+        text-align: center;
+      }
+
+      .about-image img {
+        width: 100%;
+        max-width: 18.75rem;
+        border-radius: 1rem;
+      }
+
+      .about-text {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .about-text h3 {
+        font-family: "Playfair Display", serif;
+        font-style: italic;
+        font-weight: 400;
+        color: #2c3e50;
+      }
+
+      .about-text p {
+        font-size: 1.05rem;
+        color: #5a6c7d;
+        line-height: 1.8;
+        text-align: justify;
+      }
+
+      .info-card-container {
+        display: flex;
+        gap: 1.25rem;
+        margin: 1.25rem 0;
+      }
+
+      .info-card {
+        flex: 1;
+        padding: 1.5rem 1rem;
+        border: 0.15rem solid var(--accent-color);
+        border-radius: 0.75rem;
+        text-align: center;
+        background-color: var(--white);
+        transition: all var(--transition-speed);
+        box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.05);
+      }
+
+      .info-card:hover {
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+        transform: translateY(-0.25rem);
+        background-color: #fef5f5;
+        border-color: var(--hover-color);
+      }
+
+      .info-card h4 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--primary-color);
+        margin-bottom: 0.5rem;
+      }
+
+      .info-card p {
+        font-size: 0.95rem;
+        color: #5a6c7d;
+      }
+
+      /* EXPERIENCE SECTION */
+      #experience {
+        background-color: var(--light-bg-color);
+      }
+
+      .experience-container {
+        display: flex;
+        gap: 2.5rem;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .experience-card {
+        flex: 1;
+        min-width: 18.75rem;
+        padding: 2rem;
+        background-color: var(--white);
+        border-radius: var(--border-radius);
+        box-shadow: 0 0.25rem 0.625rem rgba(0, 0, 0, 0.05);
+        text-align: center;
+        transition: all var(--transition-speed);
+      }
+
+      .experience-card:hover {
+        transform: translateY(-0.25rem);
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+      }
+
+      .experience-card h3 {
+        color: var(--primary-color);
+        margin-bottom: 1.25rem;
+        border-bottom: 0.125rem solid var(--accent-color);
+        padding-bottom: 0.5rem;
+        font-family: "Playfair Display", serif;
+      }
+
+      .skill-list {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: left;
+        margin-top: 0.9375rem;
+        padding: 0;
+      }
+
+      .skill-list li {
+        width: calc(50% - 0.625rem);
+        margin-bottom: 0.9375rem;
+        font-weight: 400;
+        display: flex;
+        align-items: center;
+        color: var(--secondary-color);
+      }
+
+      .skill-list li::before {
+        content: "•";
+        color: var(--accent-color);
+        font-size: 1.2rem;
+        margin-right: 0.625rem;
+      }
+
+      /* CONTACT SECTION */
+      #contact {
+        text-align: center;
+        background-color: var(--light-bg-color);
+        padding: 5rem 1.25rem;
+      }
+
+      #contact p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        color: var(--secondary-color);
+      }
+
+      .contact-links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .contact-links a {
+        display: inline-block;
+        padding: 0.75rem 1.5625rem;
+        border: 0.125rem solid var(--accent-color);
+        border-radius: var(--border-radius);
+        text-decoration: none;
+        color: var(--accent-color);
+        font-weight: 600;
+        transition: all var(--transition-speed);
+      }
+
+      .contact-links a:hover {
+        background-color: var(--accent-color);
+        color: var(--white);
+        border-color: var(--accent-color);
+      }
+
+      /* FOOTER */
+      footer {
+        text-align: center;
+        padding: 1.25rem;
+        border-top: 0.0625rem solid #eee;
+        background-color: var(--white);
+      }
+
+      .footer-nav a {
+        margin: 0 0.625rem;
+        color: var(--secondary-color);
+        text-decoration: none;
+        transition: color var(--transition-speed);
+      }
+
+      .footer-nav a:hover {
+        color: var(--accent-color);
+      }
+
+      .copyright {
+        margin-top: 0.625rem;
+        font-size: 0.85rem;
+        color: var(--secondary-color);
+      }
+
+      /* ✅ Responsive layout adjustments */
+      @media (max-width: 56.25rem) {
+        /* Tablet (≤900px) */
+        .about-grid {
+          flex-direction: column;
+        }
+
+        .info-card-container {
+          flex-direction: column;
+        }
+
+        .experience-container {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .skill-list li {
+          width: 100%;
+        }
+
+        .contact-links {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .contact-links a {
+          width: 100%;
+          text-align: center;
+        }
+
+        .footer-nav {
+          display: flex;
+          flex-direction: column;
+          gap: 0.5rem;
+          margin-top: 1rem;
+        }
+      }
+
+      @media (max-width: 37.5rem) {
+        /* Mobile (≤600px) */
+        .section-padding {
+          padding: 3.125rem 0.9375rem;
+        }
+
+        nav {
+          flex-wrap: wrap;
+        }
+
+        .landing-content h1 {
+          font-size: 2.5rem;
+        }
+
+        .cta-group {
+          display: flex;
+          flex-direction: column;
+          gap: 0.625rem;
+        }
+
+        .cta-group a {
+          margin: 0;
+          width: 100%;
+        }
+
+        .contact-links a {
+          margin: 0.3125rem;
+        }
+
+        .footer-nav a {
+          font-size: 0.95rem;
+        }
+      }
     </style>
   </head>
 
   <body>
-    <!-- ! Start of nav (Main Navigation) -->
     <nav>
       <a href="#landing">Home</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
-      <a href="#contacts">Contact</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <!-- ! End of nav (Main Navigation) -->
 
-    <!-- ! Start of Landing section -->
     <section id="landing" class="section-padding">
       <div class="landing-content">
-        <!-- Create a placeholder for profile image -->
         <img
           src="https://placehold.co/200x200/000000/FFFFFF?text=FR"
           alt="Profile Picture Placeholder"
           class="profile-pic-large"
         />
-        <!-- Name and Designation -->
         <p>Hello, I&apos;m</p>
         <h1>Fareeda Hamid</h1>
         <p>Jr Fullstack Developer | Mid-career Professional</p>
@@ -192,63 +451,100 @@
         </div>
       </div>
     </section>
-    <!-- ! End of Landing section -->
 
-    <!-- ! Start of About Me section -->
-    <section class="section-padding">
-      <!-- Top section -->
+    <!-- ABOUT -->
+    <section id="about" class="section-padding">
       <h2>About Me</h2>
-
-      <!-- Bottom section -->
-      <div>
-        <div>
+      <div class="about-grid">
+        <div class="about-image">
           <img
             src="https://placehold.co/600x600/CCCCCC/6c757d?text=My+Portrait"
-            alt="Placeholder image for Portrait"
+            alt="Fareeda portrait placeholder"
           />
         </div>
-
-        <div>
-          <h3>"My Passion? Product Development through Clean Code..."</h3>
+        <div class="about-text">
+          <h3>"Passionate about building meaningful digital experiences."</h3>
           <p>
-            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Amet
-            excepturi aut eos aperiam quasi. Animi officiis eaque ipsum
-            excepturi saepe.
+            I’m a mid-career professional transitioning into fullstack
+            development, bringing 5+ years of experience in quality assurance
+            and data-driven decision-making. I’m deeply interested in crafting
+            clean, scalable code and turning ideas into intuitive web
+            experiences.
+          </p>
+
+          <div class="info-card-container">
+            <div class="info-card">
+              <h4>Experience</h4>
+              <p>5+ years</p>
+              <p>Quality Assurance</p>
+            </div>
+            <div class="info-card">
+              <h4>Education</h4>
+              <p>B.Sc. Electrical Engineering</p>
+              <p>M.Sc. Masters Degree</p>
+            </div>
+          </div>
+
+          <p>
+            Currently exploring front-end and back-end integration techniques,
+            API development, and deployment pipelines while learning React and
+            modern JavaScript frameworks.
           </p>
         </div>
-
-        <div> 
-          <div>
-            <h4>5+ Years</h4>
-            <p>Quality Assurance</p>
-          </div>
-          <div>
-            <h4>BE. Electrical Engineering</h4>
-            <p>Education</p>
-          </div>
-        </div>
-
-        <p>
-          <!-- Personal quote -->
-        </p>
       </div>
     </section>
-    <!-- ! End of About Me section -->
 
-    <!-- ! Start of Experience section -->
-    <!-- Insert HTML syntax here -->
-    <!-- ! End of Experience section -->
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section-padding">
+      <h2>Skills</h2>
+      <div class="experience-container">
+        <div class="experience-card">
+          <h3>Tech Stack</h3>
+          <ul class="skill-list">
+            <li>HTML5 & Semantic Markup</li>
+            <li>CSS3 (and Bootstrap)</li>
+            <li>JavaScript (ES6+)</li>
+            <li>React</li>
+            <li>Java</li>
+            <li>Spring Boot (Maven)</li>
+          </ul>
+        </div>
 
-    <!-- ! Start of Projects section -->
-    <!-- Insert HTML syntax here -->
-    <!-- ! End of Projects section -->
+        <div class="experience-card">
+          <h3>Tools & Concepts</h3>
+          <ul class="skill-list">
+            <li>Version Control (Git, GitHub)</li>
+            <li>Client-Server Architecture</li>
+            <li>API Development (Postman)</li>
+            <li>Unit Testing (Jest/jUnit)</li>
+            <li>VS Code</li>
+            <li>IntelliJ IDEA</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <!-- ! Start of Contact section -->
-    <!-- Insert HTML syntax here -->
-    <!-- ! End of Contact section -->
+    <!-- CONTACT -->
+    <section id="contact" class="section-padding">
+      <h2>Contact Me</h2>
+      <p>Let’s connect and create something impactful together.</p>
+      <div class="contact-links">
+        <a href="mailto:fareeda@example.com">Email Me</a>
+        <a href="https://linkedin.com/in/fareedahamid">LinkedIn Profile</a>
+      </div>
+    </section>
 
-    <!-- ! Start of Footer -->
-    <!-- Insert HTML syntax here -->
-    <!-- ! End of Footer -->
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="copyright">
+        &copy; 2025 Fareeda Hamid. All rights reserved.
+      </p>
+    </footer>
   </body>
 </html>
