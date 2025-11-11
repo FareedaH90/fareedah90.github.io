@@ -1,137 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio | Fareeda Hamid</title>
 
-    <!-- Google Fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/styles.css">
-  </head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Fareeda Hamid</title>
 
-  <body>
-    <nav>
-      <a href="#landing">Home</a>
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <nav>
+    <a href="#landing">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="landing" class="section-padding">
+    <div class="landing-content">
+      <img src="https://placehold.co/200x200/000000/FFFFFF?text=FR" alt="Profile Picture Placeholder"
+        class="profile-pic-large" />
+      <p>Hello, I&apos;m</p>
+      <h1>Fareeda Hamid</h1>
+      <p>Jr Fullstack Developer | Mid-career Professional</p>
+      <div class="cta-group">
+        <a href="#contact" class="secondary-cta">Contact Me</a>
+        <a href="#" class="primary-cta">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-padding">
+    <h2>About Me</h2>
+    <div class="about-grid">
+      <div class="about-image">
+        <img src="https://placehold.co/600x600/CCCCCC/6c757d?text=My+Portrait" alt="Fareeda portrait placeholder" />
+      </div>
+      <div class="about-text">
+        <h3>"Passionate about building meaningful digital experiences."</h3>
+        <p>
+          I’m a mid-career professional transitioning into fullstack
+          development, bringing 5+ years of experience in quality assurance
+          and data-driven decision-making. I’m deeply interested in crafting
+          clean, scalable code and turning ideas into intuitive web
+          experiences.
+        </p>
+
+        <div class="info-card-container">
+          <div class="info-card">
+            <h4>Experience</h4>
+            <p>5+ years</p>
+            <p>Quality Assurance</p>
+          </div>
+          <div class="info-card">
+            <h4>Education</h4>
+            <p>B.Sc. Electrical Engineering</p>
+            <p>M.Sc. Masters Degree</p>
+          </div>
+        </div>
+
+        <p>
+          Currently exploring front-end and back-end integration techniques,
+          API development, and deployment pipelines while learning React and
+          modern JavaScript frameworks.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section-padding">
+    <h2>Skills</h2>
+    <div class="experience-container">
+      <div class="experience-card">
+        <h3>Tech Stack</h3>
+        <ul class="skill-list">
+          <li>HTML5 & Semantic Markup</li>
+          <li>CSS3 (and Bootstrap)</li>
+          <li>JavaScript (ES6+)</li>
+          <li>React</li>
+          <li>Java</li>
+          <li>Spring Boot (Maven)</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>Tools & Concepts</h3>
+        <ul class="skill-list">
+          <li>Version Control (Git, GitHub)</li>
+          <li>Client-Server Architecture</li>
+          <li>API Development (Postman)</li>
+          <li>Unit Testing (Jest/jUnit)</li>
+          <li>VS Code</li>
+          <li>IntelliJ IDEA</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ! Start of Projects section -->
+  <section id="projects" class="section-padding">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img class="project-image" src="assets/img/mobile-app.jpg">
+        <div class="project-details">
+          <h3>Capstone project</h3>
+          <p>
+            Developed a dynamic, product cart application with authentication
+            and checkout features.
+          </p>
+          <div class="project-links">
+            <a href="#">View Demo</a>
+            <a href="#">GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img class="project-image" src="assets/img/data-tracking.jpg">
+        <div class="project-details">
+          <h3>Spotify Playlist</h3>
+          <p>
+            Designed and styled a dashboard in React that captures user's
+            playlist through Spotify APIs.
+          </p>
+          <div class="project-links">
+            <a href="#">View Demo</a>
+            <a href="#">GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <img class="project-image" src="assets/img/web-design.jpg">
+        <div class="project-details">
+          <h3>Student Enrolment System</h3>
+          <p>
+            Created an enrolment system to track students' course-enrolments
+            and grade performance.
+          </p>
+          <div class="project-links">
+            <a href="#">View Demo</a>
+            <a href="#">GitHub Repo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ! End of Projects section -->
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-padding">
+    <h2>Contact Me</h2>
+    <p>Let’s connect and create something impactful together.</p>
+    <div class="contact-links">
+      <a href="mailto:fareeda@example.com">Email Me</a>
+      <a href="https://linkedin.com/in/fareedahamid">LinkedIn Profile</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-nav">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
-    </nav>
+    </div>
+    <p class="copyright">
+      &copy; 2025 Fareeda Hamid. All rights reserved.
+    </p>
+  </footer>
+</body>
 
-    <section id="landing" class="section-padding">
-      <div class="landing-content">
-        <img
-          src="https://placehold.co/200x200/000000/FFFFFF?text=FR"
-          alt="Profile Picture Placeholder"
-          class="profile-pic-large"
-        />
-        <p>Hello, I&apos;m</p>
-        <h1>Fareeda Hamid</h1>
-        <p>Jr Fullstack Developer | Mid-career Professional</p>
-        <div class="cta-group">
-          <a href="#contact" class="secondary-cta">Contact Me</a>
-          <a href="#" class="primary-cta">Download CV</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section-padding">
-      <h2>About Me</h2>
-      <div class="about-grid">
-        <div class="about-image">
-          <img
-            src="https://placehold.co/600x600/CCCCCC/6c757d?text=My+Portrait"
-            alt="Fareeda portrait placeholder"
-          />
-        </div>
-        <div class="about-text">
-          <h3>"Passionate about building meaningful digital experiences."</h3>
-          <p>
-            I’m a mid-career professional transitioning into fullstack
-            development, bringing 5+ years of experience in quality assurance
-            and data-driven decision-making. I’m deeply interested in crafting
-            clean, scalable code and turning ideas into intuitive web
-            experiences.
-          </p>
-
-          <div class="info-card-container">
-            <div class="info-card">
-              <h4>Experience</h4>
-              <p>5+ years</p>
-              <p>Quality Assurance</p>
-            </div>
-            <div class="info-card">
-              <h4>Education</h4>
-              <p>B.Sc. Electrical Engineering</p>
-              <p>M.Sc. Masters Degree</p>
-            </div>
-          </div>
-
-          <p>
-            Currently exploring front-end and back-end integration techniques,
-            API development, and deployment pipelines while learning React and
-            modern JavaScript frameworks.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section-padding">
-      <h2>Skills</h2>
-      <div class="experience-container">
-        <div class="experience-card">
-          <h3>Tech Stack</h3>
-          <ul class="skill-list">
-            <li>HTML5 & Semantic Markup</li>
-            <li>CSS3 (and Bootstrap)</li>
-            <li>JavaScript (ES6+)</li>
-            <li>React</li>
-            <li>Java</li>
-            <li>Spring Boot (Maven)</li>
-          </ul>
-        </div>
-
-        <div class="experience-card">
-          <h3>Tools & Concepts</h3>
-          <ul class="skill-list">
-            <li>Version Control (Git, GitHub)</li>
-            <li>Client-Server Architecture</li>
-            <li>API Development (Postman)</li>
-            <li>Unit Testing (Jest/jUnit)</li>
-            <li>VS Code</li>
-            <li>IntelliJ IDEA</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section-padding">
-      <h2>Contact Me</h2>
-      <p>Let’s connect and create something impactful together.</p>
-      <div class="contact-links">
-        <a href="mailto:fareeda@example.com">Email Me</a>
-        <a href="https://linkedin.com/in/fareedahamid">LinkedIn Profile</a>
-      </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-      <div class="footer-nav">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </div>
-      <p class="copyright">
-        &copy; 2025 Fareeda Hamid. All rights reserved.
-      </p>
-    </footer>
-  </body>
 </html>
